@@ -189,7 +189,7 @@ wheels = [
 
 [[package]]
 name = "competitive-verifier"
-version = "4.2.4"
+version = "4.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "appdirs" },
@@ -201,9 +201,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5b/62/5d5759c6c97db7fb37ffb46f05335295ab232440552dee2985d1379385c5/competitive_verifier-4.2.4.tar.gz", hash = "sha256:1c175494d409b0edbf0dafa8f7630a89a32052490eb5155cd75bb43f1d32a582", size = 145922, upload-time = "2026-12-03T23:36:47.704Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1c/81/9ff35892bbe141b3814cf889120eb6690f9e9c8fa6ba614a4ed581508b73/competitive_verifier-4.3.1.tar.gz", hash = "sha256:0979360a55a68afcb6bed3ecec540c6312eb4ca02944e468280e851a9f2bf290", size = 147614, upload-time = "2026-12-10T02:11:59.512Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/3e/0aa325a62bba50cc3305175d264c8b8bb14725875fbf7436aa24841eb82f/competitive_verifier-4.2.4-py3-none-any.whl", hash = "sha256:09a9a9233c895de77caa3d0dac68bbfba190c243ab008362c9fdf3e20e384558", size = 103449, upload-time = "2026-12-03T23:36:48.694Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/68/faf8a639c47ba8871884607514b6b50ce8c5db045b129a4bbcb5fbdb6fd8/competitive_verifier-4.3.1-py3-none-any.whl", hash = "sha256:7f96c215500f44897f28ec026128386f13c13812d4ec75c6d9e64df54ede41e1", size = 104156, upload-time = "2026-12-10T02:12:00.357Z" },
 ]
 
 [[package]]
